@@ -11,8 +11,16 @@ La predicción para el nuevo punto de datos se basa en la clase o valor de la ma
 <img width="215" height="197" alt="image" src="https://github.com/user-attachments/assets/e83c2adf-c9c5-4dc8-afe3-e0ba5e93bc63" />
 
 
+***
+
 
 ### COMPLEJIDAD ALGORÍTMICA
 
+**Temporal:** _O(n⋅d)_ 
+La complejidad durante la predicción es lineal. Requiere calcular la distancia del nuevo estudiante a todos los n estudiantes existentes en el d-espacio de características (notas, afinidad).
+
+
+
+***
 
 
